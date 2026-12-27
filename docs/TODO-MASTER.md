@@ -81,7 +81,7 @@ Abarbeitung strikt von oben nach unten. Details und „Fertig, wenn“ stehen im
 | --- | --- | --- |
 | ☐ | **Zwei-Faktor-Anmeldung** für GitHub-Konto nordstern-ffm aktivieren (neues Konto, Hauptschutz des Projekts) | A |
 | ✓ | Interne Notizen und Vornamen Dritter aus dem Repo genommen (15.11.2026, E20) – offen: Git-Historie bereinigen (siehe `docs/OFFEN.md`) | A entscheidet |
-| ☐ | Impressum-Daten: Anschrift, E-Mail, Telefon → `data/site.json` | A |
+| ☑ | Impressum-Daten: Anschrift, E-Mail, Telefon → `data/site.json` (27.12.2026; Kontaktknöpfe erst mit `kontakt_freigegeben: true`) | A |
 | ☐ | Domain kaufen (nur Domain), DNS nach `docs/DOMAIN-SETUP.md`, Zwei-Faktor beim Registrar | A |
 | ☐ | Phase 2 (Aufgaben 1–10) abnehmen, PR `ux-phase2 → main` prüfen und mergen (1–3 erledigt, siehe Reihenfolge oben) | A + CC |
 | ☐ | Datenschutzerklärung an alle neuen Funktionen anpassen (Audio, lokale Skripte E16, E-Mail-Einsendungen, Anzeigen/UTM, externe Links) | CC + Chat prüft |
