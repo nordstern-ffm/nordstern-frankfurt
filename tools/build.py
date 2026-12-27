@@ -153,7 +153,7 @@ def timeline():
 
 
 def kontakt_zeile():
-    if B["email"]:
+    if B["email"] and SITE.get("kontakt_freigegeben"):       # Impressum zeigt die E-Mail immer, die Knöpfe erst nach Freigabe
         return f'<a class="btn btn-primary" href="mailto:{E(B["email"])}">{icon("mail")}E-Mail schreiben</a>'
     return '<p class="notice">Kontaktadresse wird vor dem Start ergänzt.</p>'
 
@@ -679,11 +679,11 @@ def feld(v):
 
 page("impressum.html", "Impressum", "Impressum von Nordstern Frankfurt.", f"""
 <h1>Impressum</h1>
-<p>Angaben gemäß § 5 DDG</p>
+<p>Anbieterkennzeichnung</p>
 <p>{E(B["name"])}<br>{E(B["firma"])}<br>{feld(B["anschrift"])}</p>
 <p>E-Mail: {feld(B["email"])}<br>Telefon: {feld(B["telefon"])}</p>
 <p>{feld(B["ust_id_oder_hinweis"])}</p>
-<p>Inhaltlich verantwortlich nach § 18 Abs. 2 MStV: {E(B["name"])}, Anschrift wie oben.</p>
+<p>Inhaltlich verantwortlich: {E(B["name"])}, Anschrift wie oben.</p>
 <p>Für den Bereich „Standpunkte“ ist die {E(STAND["herausgeber"])} verantwortlich.</p>
 """)
 page("datenschutz.html", "Datenschutz", "Datenschutzerklärung von Nordstern Frankfurt.", f"""
