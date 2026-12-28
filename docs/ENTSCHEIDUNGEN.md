@@ -232,3 +232,11 @@ Umsetzung nach Abschluss aller Inhaltsaufgaben (TODO-MASTER G1–G3).
 | --- | --- | --- | --- |
 | Preise erst mit dem Zahlungslink festlegen | weniger Pflege | blockiert den nächsten Schritt | verworfen |
 | **Preise jetzt eintragen, Pakete unsichtbar lassen** | Zahlungslink kann sofort passend angelegt werden | Preise vor dem Start noch einmal ansehen | **gewählt** |
+
+## E31 · Checklisten zum Abhaken ohne Skript (André „Ok“, 28.12.2026)
+**Gewählt:** Zeilen mit `- [ ] Text` werden in Beiträgen zu Kästchen. Es wird nichts gespeichert und nichts gesendet.
+| Alternative | Nutzen | Nachteil | Ergebnis |
+| --- | --- | --- | --- |
+| Nutzung der Checkliste messen | Zahlen | gegen „keine Tracker“ | verworfen (André) |
+| Häkchen im Browser merken | bleiben beim nächsten Besuch | braucht JavaScript | verworfen |
+| **Kästchen nur mit HTML** | sofort nutzbar, kein Datenabfluss | Häkchen sind nach dem Schließen weg | **gewählt** |

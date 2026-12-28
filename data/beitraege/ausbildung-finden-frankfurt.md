@@ -67,14 +67,16 @@ Du wohnst in der Ausbildung nicht mehr bei deinen Eltern? Dann kann es einen Zus
 
 ## Checkliste für deine Bewerbung
 
-1. **Betrieb fragen:** Möchte er ein Online-Formular, eine E-Mail oder Papier?
-2. **Lebenslauf, eine Seite:** Name, Kontakt, Schule, Praktika, Sprachen, was du gut kannst.
-3. **Nur Wahres schreiben:** Eine Lücke kannst du erklären. Eine erfundene Angabe fällt im Gespräch auf.
-4. **Anschreiben:** Warum dieser Beruf? Warum dieser Betrieb? Wann kannst du anfangen?
-5. **Zeugnisse:** die letzten beiden, gut lesbar, als eine PDF-Datei.
-6. **E-Mail-Adresse:** am besten dein Name, kein Spitzname.
-7. **Gegenlesen lassen:** in der Familie, in der Schule oder in der Beratung.
-8. **Notieren:** Wo hast du dich wann beworben? Nach zwei Wochen ohne Antwort freundlich nachfragen.
+Tippe an, was du erledigt hast. Niemand sieht deine Häkchen, auch wir nicht. Beim Schließen der Seite sind sie wieder weg.
+
+- [ ] **Betrieb fragen:** Möchte er ein Online-Formular, eine E-Mail oder Papier?
+- [ ] **Lebenslauf, eine Seite:** Name, Kontakt, Schule, Praktika, Sprachen, was du gut kannst.
+- [ ] **Nur Wahres schreiben:** Eine Lücke kannst du erklären. Eine erfundene Angabe fällt im Gespräch auf.
+- [ ] **Anschreiben:** Warum dieser Beruf? Warum dieser Betrieb? Wann kannst du anfangen?
+- [ ] **Zeugnisse:** die letzten beiden, gut lesbar, als eine PDF-Datei.
+- [ ] **E-Mail-Adresse:** am besten dein Name, kein Spitzname.
+- [ ] **Gegenlesen lassen:** in der Familie, in der Schule oder in der Beratung.
+- [ ] **Notieren:** Wo hast du dich wann beworben? Nach zwei Wochen ohne Antwort freundlich nachfragen.
 
 ## Kurz durchatmen
 
