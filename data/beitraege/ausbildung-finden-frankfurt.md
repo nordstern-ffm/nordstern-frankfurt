@@ -10,7 +10,6 @@ stadtteile: [Berkersheim, Bonames, Eckenheim, Frankfurter Berg, Preungesheim]
 links: [biz_frankfurt, ihk_ausbildungssuche, ihk_deine_ausbildung, hwk_ausbildung, hwk_lehrstellen, bab_arbeitsagentur, bibb_mindestverguetung, ihk_speed_dating]
 pruefen:
   - "André: Text lesen und freigeben, dann status auf veroeffentlicht"
-  - "Links bibb_mindestverguetung und ihk_speed_dating im Browser öffnen, dann bestaetigt eintragen (bis dahin nur Text)"
   - "Ab 04.02.2027: Hinweis auf das Azubi-Speed-Dating entfernen"
 ---
 
@@ -53,7 +52,7 @@ Du suchst eine Ausbildung und weißt nicht, wo du anfangen sollst? Geh zuerst zu
 
 > **Achtung, alter Tipp:** Das Portal „Meine Ausbildung in Deutschland“ wird zum 1. Januar 2027 eingestellt. Nutze lieber die Links oben.
 
-> **Vormerken:** Am 4. Februar 2027 lädt die IHK Frankfurt zum Azubi-Speed-Dating ein. Dort lernst du Betriebe in kurzen Gesprächen kennen. Quelle: [[link:ihk_speed_dating]]
+> **Vormerken:** Am 4. Februar 2027 lädt die IHK Frankfurt zum Azubi-Speed-Dating ein. Dort sprichst du je 10 Minuten mit Betrieben. Du musst dich nicht anmelden. Quelle: [[link:ihk_speed_dating]]
 
 ## Was du mindestens verdienst
 
