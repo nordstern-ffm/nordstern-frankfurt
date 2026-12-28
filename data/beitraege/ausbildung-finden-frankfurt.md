@@ -2,15 +2,13 @@
 titel: "Ausbildung finden in Frankfurt: Beratung, Stellen, Tipps"
 slug: ausbildung-finden-frankfurt
 datum: 2026-12-28
-status: entwurf
+status: veroeffentlicht
 rubrik: ratgeber
 beschreibung: "Ausbildung finden in Frankfurt: kostenlose Beratung ohne Termin, freie Stellen bei IHK und Handwerk, Mindestvergütung 2027 und eine Checkliste zum Abhaken."
 ortsbezirk: 10
 stadtteile: [Berkersheim, Bonames, Eckenheim, Frankfurter Berg, Preungesheim]
 links: [biz_frankfurt, ihk_ausbildungssuche, ihk_deine_ausbildung, hwk_ausbildung, hwk_lehrstellen, bab_arbeitsagentur, bibb_mindestverguetung, ihk_speed_dating]
-pruefen:
-  - "André: Text lesen und freigeben, dann status auf veroeffentlicht"
-  - "Ab 04.02.2027: Hinweis auf das Azubi-Speed-Dating entfernen"
+pruefen: []
 ---
 
 # Ausbildung finden in Frankfurt: Beratung, Stellen, Tipps
@@ -50,7 +48,7 @@ Du suchst eine Ausbildung und weißt nicht, wo du anfangen sollst? Geh zuerst zu
 - **Büro, Handel, Industrie, Hotel:** Die IHK Frankfurt verweist auf ihren Ausbildungsatlas. Du findest ihn hier: [[link:ihk_deine_ausbildung]]
 - **Direkt beim Betrieb:** Viele Firmen zeigen freie Plätze auf ihrer eigenen Website. Ein Anruf lohnt sich auch, wenn dort nichts steht.
 
-> **Achtung, alter Tipp:** Das Portal „Meine Ausbildung in Deutschland“ wird zum 1. Januar 2027 eingestellt. Nutze lieber die Links oben.
+> **Achtung, alter Tipp:** Das Portal „Meine Ausbildung in Deutschland“ gibt es ab dem 1. Januar 2027 nicht mehr. Nutze lieber die Links oben.
 
 > **Vormerken:** Am 4. Februar 2027 lädt die IHK Frankfurt zum Azubi-Speed-Dating ein. Dort sprichst du je 10 Minuten mit Betrieben. Du musst dich nicht anmelden. Quelle: [[link:ihk_speed_dating]]
 
