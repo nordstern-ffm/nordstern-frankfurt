@@ -217,3 +217,11 @@ Umsetzung nach Abschluss aller Inhaltsaufgaben (TODO-MASTER G1–G3).
 | Foto im Hero | echt | Lizenzprüfung, Personen, kein Alleinstellungsmerkmal | später ergänzend (Aufgabe 8) |
 | Illustration einer echten Skyline | wiedererkennbar | Detailtreue, Rechtefragen bei Bildvorlagen | verworfen – stilisiert |
 **Grenze:** Das Menü springt bei Fokus nicht automatisch zu; Tastaturnutzer erreichen die Checkbox per Tab und öffnen mit Leertaste. Beim Wechsel der Seite startet es geschlossen.
+
+## E29 · Ratgeber Arbeit nach Lebenslage statt nach Geschlecht und Alter (Nutzer „perfect“, 28.12.2026)
+**Gewählt:** Vier Beiträge in der Rubrik Ratgeber, jeder beginnt mit einer Lage: „Ich suche eine Ausbildung“, „Ich will wechseln“, „Ich steige wieder ein“, „Ich arbeite im Ruhestand weiter“. Der erste ist `data/beitraege/ausbildung-finden-frankfurt.md`.
+| Alternative | Nutzen | Nachteil | Ergebnis |
+| --- | --- | --- | --- |
+| Getrennte Stränge für Frauen und Männer, dazu Altersgruppen | Zielgruppen klar benannt | gleiche Inhalte doppelt, schließt Menschen aus, Teil für Frauen lag nur als Lücke vor | verworfen |
+| Klick- und Scrollmessung zum Vergleich der Themen | Zahlen | gegen „keine Tracker“ | verworfen, stattdessen 5–10 Gespräche im Stadtteil |
+| **Lebenslage** | jede Person findet sich wieder, ein Thema = eine Seite | keine Auswertung nach Gruppen | **gewählt** |

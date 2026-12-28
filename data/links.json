@@ -140,6 +140,46 @@
       "titel": "Lucide",
       "url": "https://lucide.dev",
       "bestaetigt": "2026-11-18"
+    },
+    "biz_frankfurt": {
+      "titel": "Main-BiZ Frankfurt (Agentur für Arbeit)",
+      "url": "https://www.arbeitsagentur.de/vor-ort/frankfurt-am-main/biz-frankfurt-am-main",
+      "bestaetigt": "2026-12-28"
+    },
+    "ihk_ausbildungssuche": {
+      "titel": "IHK Frankfurt: Beratung für Ausbildungssuchende",
+      "url": "https://www.frankfurt-main.ihk.de/aus-und-weiterbildung/berufsorientierung/beratung/fuer-ausbildungsplatzsuche-5190500",
+      "bestaetigt": "2026-12-28"
+    },
+    "ihk_deine_ausbildung": {
+      "titel": "IHK Frankfurt: Deine Ausbildung",
+      "url": "https://www.frankfurt-main.ihk.de/aus-und-weiterbildung/berufsorientierung/uebersicht/deine-ausbildung-5846256",
+      "bestaetigt": "2026-12-28"
+    },
+    "hwk_ausbildung": {
+      "titel": "Handwerkskammer Frankfurt-Rhein-Main: Ausbildung",
+      "url": "https://www.hwk-rhein-main.de/de/bildung/berufsorientierung-fachkraeftesicherung/schueler/berufsausbildung",
+      "bestaetigt": "2026-12-28"
+    },
+    "hwk_lehrstellen": {
+      "titel": "Handwerkskammer: freie Lehrstellen und Praktika",
+      "url": "https://portal.hwk-rhein-main.de/lehrstellenangebote/",
+      "bestaetigt": "2026-12-28"
+    },
+    "bab_arbeitsagentur": {
+      "titel": "Berufsausbildungsbeihilfe (Agentur für Arbeit)",
+      "url": "https://www.arbeitsagentur.de/bildung/ausbildung/berufsausbildungsbeihilfe-bab",
+      "bestaetigt": "2026-12-28"
+    },
+    "bibb_mindestverguetung": {
+      "titel": "Bundesinstitut für Berufsbildung: Mindestausbildungsvergütung",
+      "url": "https://www.bibb.de/de/199658.php",
+      "bestaetigt": ""
+    },
+    "ihk_speed_dating": {
+      "titel": "IHK Frankfurt: Azubi-Speed-Dating",
+      "url": "https://www.frankfurt-main.ihk.de/aus-und-weiterbildung/berufsorientierung/veranstaltungen-und-projekte/azubi-speed-dating-5190462",
+      "bestaetigt": ""
     }
   }
 }
