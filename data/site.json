@@ -6,13 +6,14 @@
   "domain": "nordstern-frankfurt.de",
   "domain_bestaetigt": false,
   "launch": false,
+  "kontakt_freigegeben": false,
   "betreiber": {
     "name": "André Schwarz",
     "firma": "Copy & Code Agency",
-    "anschrift": "",
-    "email": "",
-    "telefon": "",
-    "ust_id_oder_hinweis": ""
+    "anschrift": "Am Lausberg 8, 60435 Frankfurt am Main",
+    "email": "andre.schwarz1@t-online.de",
+    "telefon": "0152 56044541",
+    "ust_id_oder_hinweis": "Kleinunternehmer: Es wird keine Umsatzsteuer berechnet und ausgewiesen."
   },
   "verein": {
     "name": "Nachbarschaftshilfe Frankfurter Norden e.V. (in Gründung)",

@@ -1,9 +1,10 @@
 ---
-titel: "Betreuerwechsel: Welche Rechte haben Betreute – und wer hilft dabei?"
+titel: "Betreuerwechsel: Deine Rechte und wer dir dabei hilft"
 slug: betreuerwechsel-rechtlicher-beistand
 datum: 2026-11-17
 status: entwurf
-bereich: ratgeber
+rubrik: ratgeber
+beschreibung: "Betreuerwechsel in Frankfurt: Betreute können ihn selbst beantragen, ohne Zustimmung der Betreuung. So geht der Antrag, das kostet er, hier gibt es Hilfe."
 ortsbezirk: 10
 stadtteile: [Berkersheim, Bonames, Eckenheim, Frankfurter Berg, Preungesheim]
 links: []
@@ -11,12 +12,13 @@ pruefen:
   - "BGH XII ZA 2/23 (Beiordnung bei Betreuerwechsel) im Volltext lesen und Aussage ergänzen"
   - "Kontaktdaten Betreuungsbehörde Frankfurt und Betreuungsvereine bestätigen, dann als Links in data/links.json eintragen"
   - "Fachliche Gegenlese durch Betreuungsverein oder Anwältin/Anwalt für Betreuungsrecht"
+  - "Kosten der Verfahrenspflegschaft: aktuelle Vermögensgrenze am Gesetz prüfen (seit 01.06.2025 geändert), erst dann einen Betrag nennen"
   - "Beitrag gilt für ganz Frankfurt – ortsbezirk 10 nur wegen Variante A gesetzt"
 ---
 
-# Betreuerwechsel: Welche Rechte haben Betreute – und wer hilft dabei?
+# Betreuerwechsel: Deine Rechte und wer dir dabei hilft
 
-Eine rechtliche Betreuung soll helfen, nicht bevormunden. Trotzdem kommt es vor, dass Betreute mit ihrer Betreuerin oder ihrem Betreuer nicht zufrieden sind und jemand anderen möchten. Oft taucht dann die Sorge auf: Darf ich das überhaupt selbst beantragen? Und bekomme ich Hilfe, wenn die Betreuerin dagegen ist? Hier erklären wir die Grundregeln.
+Eine rechtliche Betreuung soll helfen, nicht bevormunden. Trotzdem kommt es vor, dass Betreute mit ihrer Betreuerin oder ihrem Betreuer nicht zufrieden sind und jemand anderen möchten. Oft taucht dann die Sorge auf: Darf ich das überhaupt selbst beantragen? Und bekomme ich Hilfe, wenn die Betreuerin dagegen ist? Die kurze Antwort: Ja, du darfst den Wechsel selbst beantragen, und du brauchst dafür keine Zustimmung.
 
 *Dieser Beitrag ersetzt keine Rechtsberatung. Er beschreibt die allgemeine Rechtslage nach der Betreuungsrechtsreform 2023.*
 
@@ -59,8 +61,8 @@ Für die **Beratung vorher** gilt etwas anderes: Wer sich bei einem Betreuungsve
 Es gibt mehrere Wege, und keiner hängt von der Zustimmung der Betreuerin ab:
 
 - **Beratungshilfe:** Für eine Beratung außerhalb des Gerichts. Den Antrag stellt man beim Amtsgericht des Wohnorts, schriftlich oder mündlich zu Protokoll (§ 4 BerHG). Man kann auch **direkt zu einer Anwältin oder einem Anwalt gehen** und den Antrag danach stellen – innerhalb von vier Wochen nach Beginn der Beratung (§ 6 Abs. 2 BerHG). Voraussetzung ist ein geringes Einkommen.
-- **Verfahrenskostenhilfe mit Anwalt:** Für das Gerichtsverfahren selbst. Das Gericht kann eine Anwältin oder einen Anwalt beiordnen, wenn die Sache schwierig ist (§ 78 Abs. 2 FamFG).
-- **Verfahrenspflegschaft:** Das Gericht bestellt eine Verfahrenspflegerin oder einen Verfahrenspfleger, wenn das zur Wahrung der Interessen der betreuten Person nötig ist (§ 276 FamFG). Für die betreute Person ist das kostenlos.
+- **Verfahrenskostenhilfe mit Anwalt:** Für das Gerichtsverfahren selbst. Das Gericht kann eine Anwältin oder einen Anwalt beiordnen, wenn die Sache schwierig ist (§ 78 Abs. 2 FamFG). Auch hier zählt das Einkommen, und ein Teil muss manchmal in Raten zurückgezahlt werden.
+- **Verfahrenspflegschaft:** Das Gericht bestellt eine Verfahrenspflegerin oder einen Verfahrenspfleger, wenn das zur Wahrung der Interessen der betreuten Person nötig ist (§ 276 FamFG). Die Kosten zahlt zuerst die Staatskasse. Wer genug eigenes Vermögen hat, muss sie dem Gericht aber erstatten. Frag vorher beim Betreuungsgericht nach.
 - **Kostenlose Beratung:** Betreuungsvereine und die Betreuungsbehörde beraten Betreute und Angehörige ohne Kosten.
 
 ## Wo gibt es Hilfe in Frankfurt?
@@ -79,4 +81,4 @@ Es gibt mehrere Wege, und keiner hängt von der Zustimmung der Betreuerin ab:
 
 ---
 
-*Nordstern Frankfurt gibt keine Rechtsberatung. Für den Einzelfall wenden Sie sich an einen Betreuungsverein, die Betreuungsbehörde oder eine Anwältin bzw. einen Anwalt für Betreuungsrecht.*
+*Nordstern Frankfurt gibt keine Rechtsberatung. Wende dich für deinen Fall an einen Betreuungsverein, die Betreuungsbehörde oder eine Anwältin bzw. einen Anwalt für Betreuungsrecht.*
