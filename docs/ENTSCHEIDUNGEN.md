@@ -225,3 +225,10 @@ Umsetzung nach Abschluss aller Inhaltsaufgaben (TODO-MASTER G1–G3).
 | Getrennte Stränge für Frauen und Männer, dazu Altersgruppen | Zielgruppen klar benannt | gleiche Inhalte doppelt, schließt Menschen aus, Teil für Frauen lag nur als Lücke vor | verworfen |
 | Klick- und Scrollmessung zum Vergleich der Themen | Zahlen | gegen „keine Tracker“ | verworfen, stattdessen 5–10 Gespräche im Stadtteil |
 | **Lebenslage** | jede Person findet sich wieder, ein Thema = eine Seite | keine Auswertung nach Gruppen | **gewählt** |
+
+## E30 · Preise der Agentur-Pakete (André, 28.12.2026)
+**Gewählt:** Stadtteil-Seite 490 €, Text-Paket 250 €, Bewerbungsmappe 160 €. Die Pakete bleiben unsichtbar (`aktiv: false`), bis es einen Zahlungslink aus einem eigenen Konto der Agentur gibt.
+| Alternative | Nutzen | Nachteil | Ergebnis |
+| --- | --- | --- | --- |
+| Preise erst mit dem Zahlungslink festlegen | weniger Pflege | blockiert den nächsten Schritt | verworfen |
+| **Preise jetzt eintragen, Pakete unsichtbar lassen** | Zahlungslink kann sofort passend angelegt werden | Preise vor dem Start noch einmal ansehen | **gewählt** |
