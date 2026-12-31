@@ -1,14 +1,15 @@
 # Eigene Domain – Schritt für Schritt
 
-Wunschname: **nordstern-frankfurt.de** (Alternativen: `nordstern-ffm.de`, `frankfurter-nordstern.de`, `nordlicht-frankfurt.de`).
-Verfügbarkeit wurde NICHT geprüft – zuerst beim Anbieter suchen.
+Wunschname: **nordstern-ffm.de** (Alternativen: `frankfurter-nordstern.de`, `nordlicht-frankfurt.de`).
+Laut DENIC-Abfrage am 31.12.2026 nicht registriert – das kann sich täglich ändern, beim Kauf erneut prüfen.
+**Nicht verwenden:** nordstern-frankfurt.de gehört einem Kirchenprojekt namens NORDSTERN (E31).
 
 ## 1 · Domain kaufen (ca. 5–15 € / Jahr für .de)
 Bei einem deutschen Registrar mit DNS-Verwaltung. Kein Hosting-Paket dazubuchen – Pages ist kostenlos.
 Fehler aus der Vergangenheit: ungenutztes Hosting-Paket bei frankfurt-energie.online lief weiter → **nur Domain buchen, Kündigungsfrist notieren.**
 
 ## 2 · GitHub vorbereiten (zuerst!)
-GitHub → Profil → Settings → Pages → **Add a domain** → `nordstern-frankfurt.de` → GitHub zeigt einen TXT-Eintrag (`_github-pages-challenge-nordstern-ffm`). Das verhindert, dass jemand anders die Domain auf sein Repo lenkt (Domain-Übernahme).
+GitHub → Profil → Settings → Pages → **Add a domain** → `nordstern-ffm.de` → GitHub zeigt einen TXT-Eintrag (`_github-pages-challenge-nordstern-ffm`). Das verhindert, dass jemand anders die Domain auf sein Repo lenkt (Domain-Übernahme).
 
 ## 3 · DNS-Einträge beim Registrar
 | Typ | Name | Wert |
@@ -32,4 +33,4 @@ Erst bei „0 Fehler“ committen – dann erzeugt build.py die Datei `CNAME`, e
 Repo → Settings → Pages → Custom domain steht drin → **Enforce HTTPS** anhaken (geht erst, wenn das Zertifikat da ist, meist < 1 Std., bis 24 Std.).
 
 ## E-Mail unter der Domain
-`kontakt@nordstern-frankfurt.de` braucht einen Mail-Dienst (beim Registrar oft für wenige € dabei). MX-Einträge laut Anbieter setzen.
+`kontakt@nordstern-ffm.de` braucht einen Mail-Dienst (beim Registrar oft für wenige € dabei). MX-Einträge laut Anbieter setzen.

@@ -305,6 +305,10 @@ for o in obrs:
 if termine.get("termine") and max(t["datum"] for t in termine["termine"]) < datetime.date.today().isoformat():
     warn.append("data/termine.json: alle Termine liegen in der Vergangenheit – neuen PARLIS-Export importieren")
 
+# 14. Domain (E31): nie eine Adresse eintragen, die nachweislich anderen gehört
+if site["domain"] in site.get("domains_fremd", []):
+    fehler.append(f"site.json: Domain {site['domain']} gehört anderen (domains_fremd, E31)")
+
 if "--launch" in sys.argv:
     b = site["betreiber"]
     for k in ("anschrift", "email", "telefon"):
