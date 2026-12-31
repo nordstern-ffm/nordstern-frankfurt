@@ -106,3 +106,8 @@ Format: Symptom · Ursache · Fix · Lehre · Datum. Einmal gemachte Fehler hier
 
 ## 28.12.2026 – Betreuerwechsel-Entwurf
 - **„Verfahrenspflegschaft ist kostenlos“ war falsch** · Aussage ohne Kostenquelle übernommen · Gerichte erheben die Kosten bei eigenem Vermögen von der betreuten Person zurück; Satz korrigiert, Betragsgrenze als Prüfpunkt offen · Lehre: „kostenlos“ nur mit Quelle schreiben.
+
+## 31.12.2026 – Link- und Domain-Prüfung
+- **Wunsch-Domain nordstern-frankfurt.de gehört anderen** (Kirchenprojekt NORDSTERN) · als Ziel eingetragen, ohne die Verfügbarkeit zu prüfen · auf nordstern-ffm.de umgestellt (E31), `check.py` sperrt fremde Domains · Lehre: Domain erst bei DENIC abfragen, dann eintragen.
+- **Gesperrte Seiten sahen wie kaputte Links aus** (ffm.de 403, Hessenrecht ohne Antwort, Wikimedia 429) · die Server bremsen Programme aus · `tools/linkcheck.py` trennt OK, MANUELL und KAPUTT, läuft montags automatisch · Lehre: Nur 404 und 410 heißen „kaputt“, alles andere im Browser ansehen.
+- **Sprungmarken in `lernen/` als fehlend gemeldet** (#test, #training, #lektion-1, #plan) · Fehlalarm, das Skript der Lernseite wertet sie aus · keine Änderung nötig · Lehre: Lernseiten durchklicken statt statisch prüfen.

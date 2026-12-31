@@ -232,3 +232,11 @@ Umsetzung nach Abschluss aller Inhaltsaufgaben (TODO-MASTER G1–G3).
 | --- | --- | --- | --- |
 | Preise erst mit dem Zahlungslink festlegen | weniger Pflege | blockiert den nächsten Schritt | verworfen |
 | **Preise jetzt eintragen, Pakete unsichtbar lassen** | Zahlungslink kann sofort passend angelegt werden | Preise vor dem Start noch einmal ansehen | **gewählt** |
+
+## E31 · Domain nordstern-ffm.de statt nordstern-frankfurt.de (31.12.2026)
+**Gewählt:** `nordstern-ffm.de` als Wunsch-Domain. Sie passt zum GitHub-Konto. Gekauft ist sie noch nicht, `domain_bestaetigt` bleibt `false`.
+| Alternative | Nutzen | Nachteil | Ergebnis |
+| --- | --- | --- | --- |
+| nordstern-frankfurt.de | entspricht dem Seitennamen | gehört einem Kirchenprojekt NORDSTERN | nicht möglich |
+| frankfurter-nordstern.de | gut verständlich | lang | Reserve |
+| **nordstern-ffm.de** | kurz, wie das GitHub-Konto | Verwechslung mit dem Kirchenprojekt bleibt möglich, Name vor dem Start prüfen | **gewählt** |

@@ -8,6 +8,7 @@ import json, os, shutil, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ECHTE_BILDER = json.load(open(os.path.join(ROOT, "data", "bilder.json"), encoding="utf-8"))["bilder"]
+ECHTE_SITE = json.load(open(os.path.join(ROOT, "data", "site.json"), encoding="utf-8"))
 WEBP = b"RIFF\x1a\x00\x00\x00WEBPVP8L\x0d\x00\x00\x00\x2f\x00\x00\x00\x10\x07\x10\x11\x11\x88\x88\xfe\x07\x00"
 EINTRAG = {"datei": "img/test.webp", "titel": "Testbild", "autor": "Testautor",
            "quelle_url": "https://commons.wikimedia.org/wiki/File:Test.webp", "lizenz": "CC0 1.0",
@@ -124,6 +125,8 @@ FAELLE = [
      {"extra": {"data/beitraege/zz-test.md": KOPF + "---\n# T\n[[seite:fehlt.html|weiter]]"}}),
     ("toter Link aus Unterordner", 1, "toter Link ../../fehlt.html",
      {"extra": {"ratgeber/zz/index.html": SEITE.format('<a href="../../fehlt.html">x</a>')}}),
+    ("fremde Domain", 1, "gehört anderen",
+     {"extra": {"data/site.json": json.dumps(dict(ECHTE_SITE, domain="nordstern-frankfurt.de"))}}),
     ("vollständig", 0, "0 Fehler",
      {"datei": True, "bilder": [EINTRAG], "seite": '<img src="img/test.webp" alt="Testbild">'}),
 ]
