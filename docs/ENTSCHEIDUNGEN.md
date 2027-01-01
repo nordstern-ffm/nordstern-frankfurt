@@ -240,3 +240,11 @@ Umsetzung nach Abschluss aller Inhaltsaufgaben (TODO-MASTER G1–G3).
 | nordstern-frankfurt.de | entspricht dem Seitennamen | gehört einem Kirchenprojekt NORDSTERN | nicht möglich |
 | frankfurter-nordstern.de | gut verständlich | lang | Reserve |
 | **nordstern-ffm.de** | kurz, wie das GitHub-Konto | Verwechslung mit dem Kirchenprojekt bleibt möglich, Name vor dem Start prüfen | **gewählt** |
+
+## E32 · Checklisten zum Abhaken ohne Skript (André „Ok“, 28.12.2026)
+**Gewählt:** Zeilen mit `- [ ] Text` werden in Beiträgen zu Kästchen. Es wird nichts gespeichert und nichts gesendet.
+| Alternative | Nutzen | Nachteil | Ergebnis |
+| --- | --- | --- | --- |
+| Nutzung der Checkliste messen | Zahlen | gegen „keine Tracker“ | verworfen (André) |
+| Häkchen im Browser merken | bleiben beim nächsten Besuch | braucht JavaScript | verworfen |
+| **Kästchen nur mit HTML** | sofort nutzbar, kein Datenabfluss | Häkchen sind nach dem Schließen weg | **gewählt** |

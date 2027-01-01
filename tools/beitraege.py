@@ -140,8 +140,13 @@ def markdown(body, link, bild=None):
         nonlocal liste
         if liste:
             tag, items = liste
-            li = "".join("<li>" + inline(x, link) + "</li>" for x in items)
-            out.append("<" + tag + ">" + li + "</" + tag + ">")
+            abhaken = tag == "ul" and all(x.startswith("[ ] ") for x in items)  # „- [ ] Text“ = Kästchen zum Antippen, ohne Skript
+            if abhaken:
+                li = "".join('<li><label><input type="checkbox" autocomplete="off"><span>' + inline(x[4:], link) + "</span></label></li>" for x in items)
+                tag_auf = 'ul class="abhaken"'
+            else:
+                li, tag_auf = "".join("<li>" + inline(x, link) + "</li>" for x in items), tag
+            out.append("<" + tag_auf + ">" + li + "</" + tag + ">")
             liste = None
 
     def flush_tab():
